@@ -6,8 +6,8 @@ Thank you for your interest in contributing to IndicToken! This project thrives 
 
 ### 1. Find an Issue
 
-- Browse [open issues](https://github.com/ailaysa/indictoken/issues) for tasks labeled `good first issue`, `help wanted`, or `phase-1`.
-- If you have a new idea, [open an issue](https://github.com/ailaysa/indictoken/issues/new) to discuss it first.
+- Browse [open issues](https://github.com/Ailaysa-Technologies/IndicToken/issues) for tasks labeled `good first issue`, `help wanted`, or `phase-1`.
+- If you have a new idea, [open an issue](https://github.com/Ailaysa-Technologies/IndicToken/issues/new) to discuss it first.
 
 ### 2. Fork & Branch
 
