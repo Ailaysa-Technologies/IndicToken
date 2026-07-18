@@ -1,0 +1,19 @@
+# IndicToken Code Owners
+# These owners will be automatically requested for review
+# when a pull request modifies matching files.
+
+# Default
+* @ailaysa/maintainers
+
+# Core package
+/indictoken/ @ailaysa/maintainers
+
+# Data & scripts
+/datasets/ @ailaysa/data-team
+/scripts/ @ailaysa/data-team
+
+# CI/CD
+/.github/ @ailaysa/maintainers
+
+# Documentation
+/docs/ @ailaysa/docs-team
