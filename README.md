@@ -208,5 +208,5 @@ If you use IndicToken in your research, please cite:
 ---
 
 <p align="center">
-  Built with ❤️ by the <a href="https://github.com/ailaysa">Ailaysa</a> community
+  Built with ❤️ by the <a href="https://github.com/Ailaysa-Technologies">Ailaysa</a> community
 </p>
